@@ -1,0 +1,44 @@
+# Kopyalayıp config.yaml yapın ve düzenleyin.
+
+keywords_file: keywords.example.csv
+
+date_from: "2025-01-01"
+date_to: "2026-12-31"
+date_to_mode: today
+
+# --- App Store (iOS) ---
+# Her ülke mağazası için halka RSS kabaca ~500 yorum; Apple bunu artırmıyor.
+# "Eşitleme": tek ülkede 500 üstü mümkün değil; birden fazla İngilizce mağaza ile
+# toplam benzersiz yorum sayısı artar (ABD+UK+… her biri kendi ~500’ü).
+# Ticari olmayan kullanım da bu teknik sınırı kaldırmaz.
+
+# İngilizce ağırlıklı App Store bölgeleri (sırayla)
+ios_countries:
+  - us   # ABD
+  - gb   # UK
+  - au   # Avustralya
+  - ca   # Kanada
+  - nz   # Yeni Zelanda
+  - ie   # İrlanda
+  - in   # Hindistan (en mağaza)
+  - sg   # Singapur
+  - za   # Güney Afrika
+
+# --- Google Play ---
+# Sadece İngilizce dil + seçilen ülke mağazası (keyword listesi İngilizce ise uyumlu)
+android_locales:
+  - { lang: en, country: us }
+  - { lang: en, country: gb }
+  - { lang: en, country: au }
+  - { lang: en, country: ca }
+  - { lang: en, country: nz }
+  - { lang: en, country: ie }
+  - { lang: en, country: in }
+  - { lang: en, country: sg }
+  - { lang: en, country: za }
+  - { lang: en, country: ph }
+
+apps:
+  - name: "Örnek Uygulama"
+    android_package: "com.example.app"
+    ios_app_id: 284815942

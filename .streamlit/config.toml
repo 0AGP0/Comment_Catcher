@@ -1,0 +1,8 @@
+# Proje klasöründen `streamlit run ui.py` çalıştırınca uygulanır.
+# Terminalde "Email:" sorusunu kapatır; tarayıcı doğrudan panele gider.
+
+[server]
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
